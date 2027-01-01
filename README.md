@@ -28,6 +28,4 @@ At TAP, I lead two teams of six engineers in Japan and Vietnam. I built a system
 
 ---
 
-I’m open to AI Solutions Architect and Forward Deployed Engineer roles.
-
 [Claude Certified Architect – Foundations](https://www.credly.com/badges/d28c8f17-e7ff-42b4-9a31-3a74c29226d6) · [allkeep.org](https://allkeep.org) · [nefayran@gmail.com](mailto:nefayran@gmail.com)
